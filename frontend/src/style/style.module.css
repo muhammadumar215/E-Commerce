@@ -1,0 +1,30 @@
+.centerInputfield{
+    padding-top: 200px;
+    text-align: center;
+}
+.inputfield{
+    border: none;
+    outline: none;
+    border-bottom: 2px solid rgb(148, 141, 141);
+    width: 100%;
+    max-width: 325px;
+    
+}
+.inputfield:focus{
+    border-bottom: 2px solid red;
+}
+.RegisterButton{
+    background-color: rgb(255, 99, 71);
+    padding: 10px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    transition: 0.5s ease;
+}
+.RegisterButton:hover{
+    background-color: rgba(223, 72, 45, 0.5);
+}

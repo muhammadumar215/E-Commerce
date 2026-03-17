@@ -1,0 +1,89 @@
+.heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 4px;
+    font-size: clamp(25px,5vw,50px);
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.headerRow{
+    display: grid;
+    grid-template-columns: 1fr 200px 200px 200px 200px;
+    font-weight: bold;
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+}
+
+.customerorder{
+    display: grid;
+    grid-template-columns: 1fr 200px 200px 200px 200px;
+    border-bottom: 1px solid #eee;
+    padding: 4px 0;
+}
+
+.headerRow span,.customerorder span{
+    text-align: left;
+}
+
+.headerRow span:not(:first-child),
+.customerorder span:not(:first-child) {
+    text-align: center;
+}
+
+@media(max-width: 800px){
+    .headerRow{
+        display: none; /* hide table header */
+    }
+
+    .customerorder{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        background: #fff;
+    }
+
+    .customerorder span{
+        display: flex;
+        justify-content: space-between;
+        font-size: 16px;
+    }
+
+    /* Label before value */
+    .customerorder span:nth-child(1)::before{
+        content: "Customer: ";
+        font-weight: bold;
+    }
+
+    .customerorder span:nth-child(2)::before{
+        content: "Total: ";
+        font-weight: bold;
+    }
+
+    .customerorder span:nth-child(3)::before{
+        content: "Status: ";
+        font-weight: bold;
+    }
+
+    .customerorder a span::before{
+        content: "Action: ";
+        font-weight: bold;
+        margin-right: 6px;
+    }
+}
+
+/* Extra Small Screens */
+@media(max-width: 450px){
+    .heading{
+        font-size: 26px;
+    }
+
+    .customerorder span{
+        font-size: 15px;
+    }
+}

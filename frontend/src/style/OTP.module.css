@@ -1,0 +1,40 @@
+.heading{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+    justify-content: center;
+}
+.Container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35px;
+}
+.Container input{
+    border:none;
+    outline: none;
+    width: 100%;
+    max-width: 325px;
+    border-bottom: 2px solid rgb(148, 141, 141);
+}
+.Container input:focus{
+    border-bottom: 2px solid red;
+}
+
+.Container button{
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 250px;
+    font-family: sans-serif;
+    font-weight: 35px;
+    background-color: rgb(29, 82, 82);
+    padding: 15px 0;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+.Container button:hover{
+    background-color:  rgb(65, 119, 119);;
+}

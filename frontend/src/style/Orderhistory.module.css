@@ -1,0 +1,39 @@
+.heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.orderHeading{
+    display: grid;
+    grid-template-columns: 1fr 200px 200px 200px 200px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.orderdetail{
+    display: grid;
+    grid-template-columns: 1fr 200px 200px 200px 200px;
+    border-bottom: 1px solid #ccc;
+    padding: 4px 0;
+    font-family: sans-serif;
+}
+
+.orderHeading span, .orderdetail span{
+    text-align: left;
+}
+
+
+.orderHeading :nth-child(2),
+.orderdetail :nth-child(2),
+.orderHeading :nth-child(3),
+.orderdetail :nth-child(3),
+.orderHeading :nth-child(4),
+.orderdetail :nth-child(4),
+.orderHeading :nth-child(5),
+.orderdetail :nth-child(5){
+    text-align: center;
+}

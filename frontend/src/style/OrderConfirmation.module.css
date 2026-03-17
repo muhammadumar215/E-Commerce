@@ -1,0 +1,66 @@
+.OrderConfimaionContainer{
+    width: 100%;
+    font-family: sans-serif;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.OrderConfimaionContainer h1{
+    font-size: 50px;
+    text-align: center;
+}
+.OrderConfimaionContainer h2{
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.orderHeader {
+    display: grid;
+    grid-template-columns: 1fr 100px 100px;
+    font-weight: bold;
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+}
+
+.orderRow {
+    display: grid;
+    grid-template-columns: 1fr 100px 100px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.orderRow span, 
+.orderHeader span {
+    text-align: left;
+}
+
+.orderHeader span:nth-child(2),
+.orderRow span:nth-child(2),
+.orderHeader span:nth-child(3),
+.orderRow span:nth-child(3) {
+    text-align: center;
+}
+
+.OrderConfimaionContainer button{
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 250px;
+    background-color: rgb(89, 89, 241);
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    font-family: sans-serif;
+    border: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.OrderConfimaionContainer button:hover{
+    background-color: rgb(22, 22, 245);
+}

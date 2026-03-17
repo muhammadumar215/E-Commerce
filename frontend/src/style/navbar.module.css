@@ -1,0 +1,91 @@
+.navbar{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-sizing: border-box;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+.navlink{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin-right: 20px;
+
+}
+.navlink a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 10px 15px;
+    font-family: sans-serif;
+}
+.navbar li a:hover{
+    color: white;
+    font-weight: bold;
+    background-color: rgb(206, 20, 20);
+}
+.logo{
+    margin-left: 50px ;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .navlink{
+        position: absolute;
+        top: 70px;
+        right: 0;
+        flex-direction: column;
+        gap: 10px;
+        background: white;
+        width: 180px;
+        border-left: 1px solid #ddd;
+        border-bottom: 1px solid #ddd;
+        padding: 10px 0;
+        display: none;         /* hidden default */
+    }
+
+    /* show when active class applied */
+    .navlink.active{
+        display: flex;
+    }
+
+    .menuicon{
+        font-size: 30px;
+        cursor: pointer;
+        display: block;
+    }
+}
+
+/* hide hamburger on desktop */
+.menuicon{
+    display: none;
+}
+@media(max-width:768px){
+    .menuicon{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        margin-right: 20px;
+    }
+}
+/* small screens text */
+@media (max-width: 450px){
+    .logo{
+      font-size: 18px;
+      text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar{
+        gap:10px;
+    }
+    .logo{
+        font-size: 20px;
+    }
+    
+}

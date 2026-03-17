@@ -1,0 +1,28 @@
+.starandbutton{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 20px;
+    align-items: center;
+}
+
+.textcomment{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.textcomment textarea{
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #ccc;
+    outline: none;
+
+}
+.textcomment textarea:focus{
+    border: 1px solid #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
